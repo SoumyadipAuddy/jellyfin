@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#76b900;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5a9000;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e0e0e0;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#grad1)" />
+  <!-- GeForce-style "RTX" text -->
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="url(#grad2)" text-anchor="middle">RTX</text>
+  <!-- VSR sub-text -->
+  <text x="64" y="96" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="rgba(255,255,255,0.9)" text-anchor="middle">Video Super Resolution</text>
+  <!-- Upward arrow indicating upscaling -->
+  <path d="M64 110 L64 100 M58 106 L64 100 L70 106" stroke="rgba(255,255,255,0.8)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Small NVIDIA green accent -->
+  <rect x="20" y="20" width="20" height="6" rx="2" fill="#76b900" opacity="0.8"/>
+</svg>
